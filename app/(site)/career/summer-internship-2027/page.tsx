@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 import { getSiteConfig } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Summer Internship 2026" };
+export const metadata = { title: "Summer Internship 2027" };
 
 const APPLICATION_PDF = "/forms/Summer_Internship_Application.pdf";
 
@@ -29,7 +29,7 @@ const fields = ["Business", "Marketing", "Finance", "Healthcare", "…and more"]
 export default async function SummerInternshipPage() {
   const config = await getSiteConfig();
   const applyMailto = `mailto:${config.contactEmail}?subject=${encodeURIComponent(
-    "Summer Internship 2026 — Application — Voice of India USA"
+    "Summer Internship 2027 — Application — Voice of India USA"
   )}&body=${encodeURIComponent(
     "Hello Voice of India USA team,\n\nPlease find my completed Summer Internship Application attached.\n\nName:\nUniversity / Major:\nField of interest:\n\nThank you,\n"
   )}`;
@@ -57,7 +57,7 @@ export default async function SummerInternshipPage() {
 
           {/* Position title */}
           <h1 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-            Summer Internship <span className="text-[#fbbf24]">2026</span>
+            Summer Internship <span className="text-[#fbbf24]">2027</span>
           </h1>
 
           {/* Position meta — location / type / fields */}
@@ -109,7 +109,7 @@ export default async function SummerInternshipPage() {
         <div className="mx-auto -mt-10 max-w-5xl px-4 sm:px-6">
           <div className="rounded-2xl border border-stone-200 bg-white p-6 shadow-lg sm:p-7">
             <div className="grid gap-6 sm:grid-cols-4">
-              <SummaryCell label="Position" value="Summer Internship 2026" />
+              <SummaryCell label="Position" value="Summer Internship 2027" />
               <SummaryCell label="Location" value="In-person · California" />
               <SummaryCell label="Work mode" value="In office · assigned" />
               <SummaryCell
@@ -319,7 +319,7 @@ export default async function SummerInternshipPage() {
         <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[#fbbf24]/20 blur-3xl" />
         <div className="relative mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
           <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#fbbf24]">
-            Summer Internship 2026
+            Summer Internship 2027
           </p>
           <h2 className="mt-2 font-display text-3xl font-extrabold leading-tight sm:text-4xl">
             Ready to take the next step?

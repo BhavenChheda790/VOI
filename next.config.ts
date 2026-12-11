@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
       // /social-work + /community merged into /serving-the-community
       { source: "/social-work", destination: "/serving-the-community", permanent: false },
       { source: "/community", destination: "/serving-the-community", permanent: false },
+      // Summer Internship rolled from 2026 -> 2027
+      { source: "/career/summer-internship-2026", destination: "/career/summer-internship-2027", permanent: false },
     ];
   },
 };

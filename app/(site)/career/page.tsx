@@ -8,12 +8,12 @@ export const metadata = { title: "Career & Internships" };
 
 const openings = [
   {
-    title: "Summer Internship 2026",
+    title: "Summer Internship 2027",
     location: "In-person · California (assigned location)",
     type: "Summer · Part-time · In office",
     description:
       "A structured in-person summer internship for students pursuing careers in business, marketing, finance, or healthcare. You'll work on-site at an assigned corporate partner's office, with mentorship throughout, building real-world experience.",
-    href: "/career/summer-internship-2026",
+    href: "/career/summer-internship-2027",
   },
 ];
 
